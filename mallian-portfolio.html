@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Mallian – Sam Saidu Academy | Makeni</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Fredoka+One&display=swap" rel="stylesheet"/>
+<style>
+  body { font-family: 'Nunito', sans-serif; background: #f0f7ff; color: #1a2744; overflow-x: hidden; }
+  .fredoka { font-family: 'Fredoka One', cursive; }
+  .card { background: white; border-radius: 24px; box-shadow: 0 8px 32px rgba(59,130,246,0.08); transition: transform 0.3s, box-shadow 0.3s; }
+  .card:hover { transform: translateY(-6px); box-shadow: 0 16px 48px rgba(59,130,246,0.14); }
+  .badge { background: #dbeafe; color: #2563eb; border-radius: 999px; font-size: 0.72rem; font-weight: 700; padding: 0.3rem 1rem; display: inline-block; letter-spacing: 0.3px; }
+  .badge-green { background: #dcfce7; color: #16a34a; }
+  .badge-purple { background: #ede9fe; color: #7c3aed; }
+  .badge-orange { background: #ffedd5; color: #ea580c; }
+  .btn-blue { background: #2563eb; color: white; border-radius: 999px; padding: 1rem 2.5rem; font-weight: 700; font-size: 0.9rem; display: inline-block; text-decoration: none; transition: background 0.2s, transform 0.1s; }
+  .btn-blue:hover { background: #1d4ed8; transform: scale(1.03); }
+  .btn-outline-blue { border: 2.5px solid #2563eb; color: #2563eb; border-radius: 999px; padding: 0.9rem 2.4rem; font-weight: 700; font-size: 0.9rem; display: inline-block; text-decoration: none; transition: all 0.2s; }
+  .btn-outline-blue:hover { background: #2563eb; color: white; }
+  .star-bg { background-image: radial-gradient(circle, #bfdbfe 1.5px, transparent 1.5px); background-size: 40px 40px; }
+  .zigzag { position: relative; }
+  .zigzag::after { content: ''; position: absolute; bottom: -20px; left: 0; right: 0; height: 20px; background: linear-gradient(135deg, #fff 25%, transparent 25%) -20px 0, linear-gradient(225deg, #fff 25%, transparent 25%) -20px 0, linear-gradient(315deg, #fff 25%, transparent 25%), linear-gradient(45deg, #fff 25%, transparent 25%); background-size: 40px 40px; background-color: #eff6ff; }
+  ::-webkit-scrollbar { width: 5px; } ::-webkit-scrollbar-thumb { background: #93c5fd; border-radius: 10px; }
+
+  /* Floating animation */
+  @keyframes float { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-12px)} }
+  .float { animation: float 3.5s ease-in-out infinite; }
+  .float-delay { animation: float 3.5s ease-in-out infinite 1s; }
+
+  /* Wave divider */
+  .wave-divider { display: block; width: 100%; overflow: hidden; line-height: 0; }
+  .wave-divider svg { display: block; width: 100%; }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-sm border-b border-blue-100 px-6 md:px-12 py-4 flex justify-between items-center shadow-sm">
+  <div class="fredoka text-2xl text-[#2563eb] tracking-wide">Mallian <span class="text-[#f97316]">✦</span></div>
+  <ul class="hidden md:flex gap-8 list-none">
+    <li><a href="#about" class="text-[#6b7280] text-sm font-700 hover:text-[#2563eb] transition-colors font-semibold">About</a></li>
+    <li><a href="#school" class="text-[#6b7280] text-sm font-700 hover:text-[#2563eb] transition-colors font-semibold">School</a></li>
+    <li><a href="#interests" class="text-[#6b7280] text-sm font-700 hover:text-[#2563eb] transition-colors font-semibold">Interests</a></li>
+    <li><a href="#dreams" class="text-[#6b7280] text-sm font-700 hover:text-[#2563eb] transition-colors font-semibold">Dreams</a></li>
+    <li><a href="#contact" class="text-[#6b7280] text-sm font-700 hover:text-[#2563eb] transition-colors font-semibold">Contact</a></li>
+  </ul>
+  <a href="#contact" class="btn-blue hidden md:inline-block" style="padding:0.55rem 1.5rem;font-size:0.8rem">Say Hi 👋</a>
+</nav>
+
+<!-- HERO -->
+<section class="min-h-screen star-bg flex items-center px-6 md:px-16 pt-24 pb-16 relative overflow-hidden">
+  <!-- Decorative blobs -->
+  <div class="absolute top-16 right-0 w-80 h-80 rounded-full opacity-30 pointer-events-none" style="background:radial-gradient(circle,#bfdbfe,transparent 70%);transform:translate(30%,0)"></div>
+  <div class="absolute bottom-0 left-0 w-64 h-64 rounded-full opacity-20 pointer-events-none" style="background:radial-gradient(circle,#c7d2fe,transparent 70%);transform:translate(-30%,30%)"></div>
+
+  <div class="relative max-w-5xl mx-auto w-full grid md:grid-cols-2 gap-16 items-center">
+    <div>
+      <div class="badge inline-block mb-4">🇸🇱 JSS 3 · Sam Saidu Academy · Makeni</div>
+      <h1 class="fredoka text-[clamp(3.5rem,9vw,7rem)] leading-[1.05] text-[#1a2744] mb-6">
+        Hi, I'm<br><span class="text-[#2563eb]">Mallian!</span> 👋
+      </h1>
+      <p class="text-[#4b5563] leading-relaxed text-base md:text-lg mb-8 max-w-md font-semibold">
+        I'm a JSS 3 student at Sam Saidu Academy in Makeni, Sierra Leone. I love learning, making new friends, and dreaming big about my future! 🌟
+      </p>
+      <div class="flex gap-4 flex-wrap">
+        <a href="#school" class="btn-blue">My School Life 🏫</a>
+        <a href="#dreams" class="btn-outline-blue">My Dreams ✨</a>
+      </div>
+      <div class="flex gap-6 mt-10 flex-wrap">
+        <div class="card px-5 py-3 text-center">
+          <div class="fredoka text-2xl text-[#2563eb]">JSS 3</div>
+          <div class="text-[#9ca3af] text-xs mt-1 font-semibold">Current Year</div>
+        </div>
+        <div class="card px-5 py-3 text-center">
+          <div class="fredoka text-2xl text-[#2563eb]">Makeni</div>
+          <div class="text-[#9ca3af] text-xs mt-1 font-semibold">My City</div>
+        </div>
+        <div class="card px-5 py-3 text-center">
+          <div class="fredoka text-2xl text-[#2563eb]">🇸🇱</div>
+          <div class="text-[#9ca3af] text-xs mt-1 font-semibold">Sierra Leone</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Fun avatar card -->
+    <div class="relative flex justify-center">
+      <div class="float card w-72 h-72 md:w-80 md:h-80 flex items-center justify-center" style="background:linear-gradient(135deg,#dbeafe,#ede9fe)">
+        <div class="fredoka text-[8rem] text-white/60 leading-none">M</div>
+      </div>
+      <div class="float-delay absolute top-4 right-4 card px-4 py-3 text-sm font-bold shadow-xl">
+        <span class="text-yellow-400">⭐</span> Future Leader
+      </div>
+      <div class="float absolute bottom-8 left-0 card px-4 py-3 text-xs font-bold text-[#4b5563]">
+        📚 Always Learning
+      </div>
+      <div class="float-delay absolute top-1/2 -right-4 card px-3 py-2 text-xs font-bold text-[#2563eb]">
+        🏆 Sam Saidu Academy
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WAVE DIVIDER -->
+<div class="wave-divider">
+  <svg viewBox="0 0 1440 60" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+    <path d="M0,40 C360,80 1080,0 1440,40 L1440,60 L0,60 Z" fill="white"/>
+  </svg>
+</div>
+
+<!-- ABOUT -->
+<section id="about" class="py-20 px-6 md:px-16 bg-white">
+  <div class="max-w-5xl mx-auto grid md:grid-cols-2 gap-16 items-center">
+    <div>
+      <div class="badge inline-block mb-6">About Me 😊</div>
+      <h2 class="fredoka text-4xl md:text-5xl text-[#1a2744] mb-6 leading-tight">A student with<br>big <span class="text-[#2563eb]">dreams!</span></h2>
+      <p class="text-[#4b5563] leading-relaxed mb-4 font-semibold">I'm Mallian — a JSS 3 pupil at Sam Saidu Academy in Makeni, Sierra Leone. I wake up every day excited to learn something new and take one more step towards my future.</p>
+      <p class="text-[#4b5563] leading-relaxed mb-8 font-semibold">I enjoy my studies, I love spending time with my classmates and teachers, and I'm passionate about being the best version of myself. Sierra Leone is my home and I want to make it proud! 🇸🇱</p>
+      <div class="flex flex-wrap gap-3">
+        <span class="badge">📖 Loves Reading</span>
+        <span class="badge badge-green">🏃 Active & Sporty</span>
+        <span class="badge badge-purple">🎨 Creative Thinker</span>
+        <span class="badge badge-orange">🤝 Team Player</span>
+      </div>
+    </div>
+    <div class="grid grid-cols-2 gap-4">
+      <div class="card p-6 text-center">
+        <div class="text-4xl mb-3">🏫</div>
+        <h3 class="fredoka text-lg text-[#2563eb] mb-1">Sam Saidu</h3>
+        <p class="text-[#9ca3af] text-xs font-semibold">Academy, Makeni</p>
+      </div>
+      <div class="card p-6 text-center">
+        <div class="text-4xl mb-3">📚</div>
+        <h3 class="fredoka text-lg text-[#2563eb] mb-1">JSS 3</h3>
+        <p class="text-[#9ca3af] text-xs font-semibold">My Current Class</p>
+      </div>
+      <div class="card p-6 text-center">
+        <div class="text-4xl mb-3">📍</div>
+        <h3 class="fredoka text-lg text-[#2563eb] mb-1">Makeni</h3>
+        <p class="text-[#9ca3af] text-xs font-semibold">Northern Sierra Leone</p>
+      </div>
+      <div class="card p-6 text-center">
+        <div class="text-4xl mb-3">🌟</div>
+        <h3 class="fredoka text-lg text-[#2563eb] mb-1">Ambitious</h3>
+        <p class="text-[#9ca3af] text-xs font-semibold">Always aiming high</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WAVE DIVIDER -->
+<div class="wave-divider" style="background:white">
+  <svg viewBox="0 0 1440 60" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+    <path d="M0,20 C360,60 1080,-20 1440,20 L1440,60 L0,60 Z" fill="#f0f7ff"/>
+  </svg>
+</div>
+
+<!-- SCHOOL LIFE -->
+<section id="school" class="py-20 px-6 md:px-16 bg-[#f0f7ff]">
+  <div class="max-w-5xl mx-auto">
+    <div class="text-center mb-16">
+      <div class="badge inline-block mb-4">My School 🏫</div>
+      <h2 class="fredoka text-4xl md:text-5xl text-[#1a2744] mb-4">Life at Sam Saidu<br><span class="text-[#2563eb]">Academy!</span></h2>
+      <p class="text-[#6b7280] font-semibold max-w-lg mx-auto">Sam Saidu Academy in Makeni is where my journey began. Every day at school is a new adventure full of learning and growth.</p>
+    </div>
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="card p-8">
+        <div class="w-14 h-14 rounded-2xl flex items-center justify-center text-3xl mb-5 bg-blue-50">📐</div>
+        <h3 class="fredoka text-xl text-[#1a2744] mb-3">Maths & Science</h3>
+        <p class="text-[#6b7280] text-sm leading-relaxed font-semibold">Numbers and experiments are my thing! I love solving problems and understanding how the world works through science and mathematics.</p>
+      </div>
+      <div class="card p-8">
+        <div class="w-14 h-14 rounded-2xl flex items-center justify-center text-3xl mb-5 bg-green-50">🗣️</div>
+        <h3 class="fredoka text-xl text-[#1a2744] mb-3">English & Communication</h3>
+        <p class="text-[#6b7280] text-sm leading-relaxed font-semibold">I'm working hard on my English so I can express myself clearly, write well, and communicate confidently with the world one day.</p>
+      </div>
+      <div class="card p-8">
+        <div class="w-14 h-14 rounded-2xl flex items-center justify-center text-3xl mb-5 bg-purple-50">🤸</div>
+        <h3 class="fredoka text-xl text-[#1a2744] mb-3">Sports & Activities</h3>
+        <p class="text-[#6b7280] text-sm leading-relaxed font-semibold">School is not just books for me! I enjoy participating in sports, extracurricular activities, and being an active member of my school community.</p>
+      </div>
+      <div class="card p-8">
+        <div class="w-14 h-14 rounded-2xl flex items-center justify-center text-3xl mb-5 bg-orange-50">🌍</div>
+        <h3 class="fredoka text-xl text-[#1a2744] mb-3">Social Studies</h3>
+        <p class="text-[#6b7280] text-sm leading-relaxed font-semibold">Learning about my country Sierra Leone, its history, geography, and the world around me keeps me curious and proud of where I come from.</p>
+      </div>
+      <div class="card p-8">
+        <div class="w-14 h-14 rounded-2xl flex items-center justify-center text-3xl mb-5 bg-pink-50">🎨</div>
+        <h3 class="fredoka text-xl text-[#1a2744] mb-3">Creative Arts</h3>
+        <p class="text-[#6b7280] text-sm leading-relaxed font-semibold">I enjoy arts and creative expression — drawing, writing stories, and finding new ways to show what's in my imagination.</p>
+      </div>
+      <div class="card p-8">
+        <div class="w-14 h-14 rounded-2xl flex items-center justify-center text-3xl mb-5 bg-yellow-50">👥</div>
+        <h3 class="fredoka text-xl text-[#1a2744] mb-3">Friends & Teamwork</h3>
+        <p class="text-[#6b7280] text-sm leading-relaxed font-semibold">Some of the best things I've learned at Sam Saidu Academy are teamwork, friendship, and how to be a supportive classmate to others.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INTERESTS -->
+<section id="interests" class="py-20 px-6 md:px-16 bg-white">
+  <div class="max-w-5xl mx-auto">
+    <div class="badge inline-block mb-6">What I Love ❤️</div>
+    <h2 class="fredoka text-4xl md:text-5xl text-[#1a2744] mb-12">My favourite <span class="text-[#2563eb]">things!</span></h2>
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+      <div class="card p-6 text-center hover:scale-105 transition-transform cursor-default">
+        <div class="text-4xl mb-3">📚</div>
+        <div class="fredoka text-base text-[#1a2744]">Reading</div>
+        <div class="text-xs text-[#9ca3af] mt-1 font-semibold">Storybooks & textbooks</div>
+      </div>
+      <div class="card p-6 text-center hover:scale-105 transition-transform cursor-default">
+        <div class="text-4xl mb-3">⚽</div>
+        <div class="fredoka text-base text-[#1a2744]">Football</div>
+        <div class="text-xs text-[#9ca3af] mt-1 font-semibold">Playing with friends</div>
+      </div>
+      <div class="card p-6 text-center hover:scale-105 transition-transform cursor-default">
+        <div class="text-4xl mb-3">🎶</div>
+        <div class="fredoka text-base text-[#1a2744]">Music</div>
+        <div class="text-xs text-[#9ca3af] mt-1 font-semibold">Listening & humming</div>
+      </div>
+      <div class="card p-6 text-center hover:scale-105 transition-transform cursor-default">
+        <div class="text-4xl mb-3">🖊️</div>
+        <div class="fredoka text-base text-[#1a2744]">Writing</div>
+        <div class="text-xs text-[#9ca3af] mt-1 font-semibold">Stories & essays</div>
+      </div>
+      <div class="card p-6 text-center hover:scale-105 transition-transform cursor-default">
+        <div class="text-4xl mb-3">🌿</div>
+        <div class="fredoka text-base text-[#1a2744]">Nature</div>
+        <div class="text-xs text-[#9ca3af] mt-1 font-semibold">Exploring outside</div>
+      </div>
+      <div class="card p-6 text-center hover:scale-105 transition-transform cursor-default">
+        <div class="text-4xl mb-3">🤝</div>
+        <div class="fredoka text-base text-[#1a2744]">Helping Others</div>
+        <div class="text-xs text-[#9ca3af] mt-1 font-semibold">Kind & caring</div>
+      </div>
+      <div class="card p-6 text-center hover:scale-105 transition-transform cursor-default">
+        <div class="text-4xl mb-3">🔭</div>
+        <div class="fredoka text-base text-[#1a2744]">Discovery</div>
+        <div class="text-xs text-[#9ca3af] mt-1 font-semibold">Curious about everything</div>
+      </div>
+      <div class="card p-6 text-center hover:scale-105 transition-transform cursor-default">
+        <div class="text-4xl mb-3">🇸🇱</div>
+        <div class="fredoka text-base text-[#1a2744]">Sierra Leone</div>
+        <div class="text-xs text-[#9ca3af] mt-1 font-semibold">My beautiful home</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DREAMS -->
+<section id="dreams" class="py-20 px-6 md:px-16 bg-[#f0f7ff]">
+  <div class="max-w-5xl mx-auto">
+    <div class="text-center mb-16">
+      <div class="badge inline-block mb-4">My Future ✨</div>
+      <h2 class="fredoka text-4xl md:text-5xl text-[#1a2744] mb-4">Big dreams for a<br><span class="text-[#2563eb]">bright future!</span></h2>
+      <p class="text-[#6b7280] font-semibold max-w-lg mx-auto">Right now I'm in JSS 3 at Sam Saidu Academy, but I have big plans for my future. Here's where I see myself going!</p>
+    </div>
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="card overflow-hidden">
+        <div class="w-full h-44 flex items-center justify-center text-6xl bg-gradient-to-br from-blue-50 to-indigo-100">📝</div>
+        <div class="p-6">
+          <div class="badge mb-3">Next Step</div>
+          <h3 class="fredoka text-xl text-[#1a2744] mb-2">Excel in BECE Exams</h3>
+          <p class="text-[#6b7280] text-sm font-semibold">My immediate goal is to pass my Junior Secondary exams with flying colours and move on to Senior Secondary School with confidence.</p>
+        </div>
+      </div>
+      <div class="card overflow-hidden">
+        <div class="w-full h-44 flex items-center justify-center text-6xl bg-gradient-to-br from-purple-50 to-pink-100">🎓</div>
+        <div class="p-6">
+          <div class="badge badge-purple mb-3">Mid-Term</div>
+          <h3 class="fredoka text-xl text-[#1a2744] mb-2">University Education</h3>
+          <p class="text-[#6b7280] text-sm font-semibold">I dream of going to university in Sierra Leone or abroad, studying a subject I'm passionate about and becoming a highly educated young woman.</p>
+        </div>
+      </div>
+      <div class="card overflow-hidden">
+        <div class="w-full h-44 flex items-center justify-center text-6xl bg-gradient-to-br from-green-50 to-emerald-100">🌍</div>
+        <div class="p-6">
+          <div class="badge badge-green mb-3">Big Dream</div>
+          <h3 class="fredoka text-xl text-[#1a2744] mb-2">Make Sierra Leone Proud</h3>
+          <p class="text-[#6b7280] text-sm font-semibold">Ultimately, I want to build a career that makes a real difference — in Sierra Leone and in the world. I know education is my greatest tool.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="py-24 px-6 text-center bg-white">
+  <div class="max-w-xl mx-auto">
+    <div class="badge inline-block mb-6">Say Hi! 👋</div>
+    <h2 class="fredoka text-[clamp(3rem,8vw,5rem)] text-[#1a2744] leading-tight mb-6">Let's be<br><span class="text-[#2563eb]">friends!</span> 🤝</h2>
+    <p class="text-[#4b5563] leading-relaxed mb-4 font-semibold">Are you a student, teacher, or someone who wants to connect with a young, ambitious learner from Sierra Leone? I'd love to hear from you!</p>
+    <p class="text-[#2563eb] font-bold text-sm mb-10">📍 Sam Saidu Academy · Makeni, Sierra Leone 🇸🇱</p>
+    <div class="flex justify-center gap-4 flex-wrap mb-10">
+      <a href="mailto:mallian@email.com" class="btn-blue">Send Me a Message 📩</a>
+      <a href="#" class="btn-outline-blue">WhatsApp 💬</a>
+    </div>
+    <div class="flex justify-center gap-6 flex-wrap">
+      <a href="#" class="text-[#9ca3af] text-sm hover:text-[#2563eb] transition-colors font-semibold">Facebook</a>
+      <a href="#" class="text-[#9ca3af] text-sm hover:text-[#2563eb] transition-colors font-semibold">Instagram</a>
+      <a href="#" class="text-[#9ca3af] text-sm hover:text-[#2563eb] transition-colors font-semibold">TikTok</a>
+    </div>
+  </div>
+</section>
+
+<!-- WAVE DIVIDER -->
+<div class="wave-divider" style="background:white">
+  <svg viewBox="0 0 1440 60" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+    <path d="M0,0 C360,60 1080,-20 1440,30 L1440,60 L0,60 Z" fill="#1a2744"/>
+  </svg>
+</div>
+
+<footer class="bg-[#1a2744] py-8 px-6 md:px-16 flex flex-col md:flex-row justify-between items-center gap-3">
+  <div class="fredoka text-2xl text-[#60a5fa]">Mallian <span class="text-yellow-400">✦</span></div>
+  <span class="text-[#6b7280] text-xs font-semibold text-center">© 2025 · JSS 3 Student · Sam Saidu Academy · Makeni, Sierra Leone 🇸🇱</span>
+  <div class="text-[#60a5fa] text-sm font-bold">Future is Bright! 🌟</div>
+</footer>
+
+</body>
+</html>
